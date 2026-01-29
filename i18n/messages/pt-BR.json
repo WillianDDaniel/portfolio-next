@@ -1,0 +1,11 @@
+{
+  "Menu": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "Footer": {
+    "rights": "Portifólio Willian D. Daniel. Todos os direitos reservados © {year} | Desenvolvido com ❤️ por Willian D. Daniel"
+  }
+}
